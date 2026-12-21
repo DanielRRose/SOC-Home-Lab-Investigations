@@ -8,9 +8,9 @@ and outcomes behind the work—not only the final result.
 
 | Area | What belongs here |
 | --- | --- |
-| [Investigations](investigations/README.md) | Alert triage, incident timelines, log analysis, threat hunting, and lessons learned |
-| [Configurations](configurations/README.md) | Tool and system setup, detection rules, deployment notes, and validation |
-| [Evidence](evidence/README.md) | Lab-wide architecture diagrams, inventory, and other supporting proof of work |
+| [Investigations](investigations/README.md) | Wazuh alerts, incident response, Active Directory authentication, endpoint forensics, network analysis, and vulnerability management |
+| [Configurations](configurations/README.md) | Reusable tool and system configuration records |
+| [Lab-wide evidence](evidence/README.md) | Architecture diagrams, inventory, and other portfolio-wide evidence |
 
 ## Lab overview
 
@@ -26,13 +26,15 @@ and outcomes behind the work—not only the final result.
 
 ## Getting started
 
-1. Copy the [investigation template](investigations/_template/README.md) into a
-   dated folder such as `investigations/2026-01-15-suspicious-powershell/`.
-2. Copy the [configuration template](configurations/_template/README.md) into
-   a folder named for the tool or system being documented.
-3. Add screenshots, sanitized logs, queries, rules, and configuration files to
-   the corresponding entry.
-4. Add the completed entry to the index in the relevant section.
+1. Choose the most relevant area from the portfolio above and follow its
+   section README. The investigation template covers all investigation types.
+2. Copy the [investigation template](investigations/_template/README.md) into
+   `investigations/`, rename it using the date and a short description, and
+   complete the sections relevant to the case.
+3. Use the [configuration template](configurations/_template/README.md) for
+   reusable setup records that should stand independently from an investigation.
+4. Add sanitized screenshots, logs, queries, and exports to the investigation's
+   `evidence/` folder, then link the entry from the investigations index.
 
 ## Investigation standard
 
