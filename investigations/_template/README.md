@@ -46,7 +46,7 @@
 
 <!-- Explain why this query was run and how to interpret the result. -->
 
-![<!-- Caption describing the evidence -->](evidence/<!-- filename -->)
+<!-- Add screenshots to evidence/ and embed them here with descriptive captions. -->
 
 ## Findings
 

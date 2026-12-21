@@ -41,7 +41,7 @@
 | --- | --- | --- | --- |
 | <!-- Trigger or generate an event --> |  |  |  |
 
-![<!-- Validation screenshot caption -->](files/<!-- filename -->)
+<!-- Add screenshots to files/ and embed them here with descriptive captions. -->
 
 ## Troubleshooting
 
