@@ -1,4 +1,4 @@
-# SOC Home Lab Investigations
+# SOC Home Lab Investigations (NOTE! this is a work in progress still getting all the details and documentation finalized many sections are still incomplete) 
 
 A portfolio for documenting my SOC home lab, investigations, detections, and
 security configurations. Each entry is written to show the reasoning, evidence,
@@ -16,10 +16,17 @@ and outcomes behind the work—not only the final result.
 
 <!-- Replace these placeholders when the first component is added. -->
 
-- **Goal:**
-- **Environment:** physical lab, virtual machines, cloud, or a mix
+- **Goal: Document SOC environment and network configuration. Conduct cyber attacks in a controlled setting. Respose to cyber incidents and events.**
+- 
+- **Environment:**
+-  physical lab, 3 Proxmox servers connected by a network switch, virtual machines deployed in proxmox cluster.,
+-  
 - **Primary operating systems:**
+-  pfSense: (firewall/router), Kali linux: (attack box), Kali purple: (SOC workstation), Ubuntu server: (Wazuh management server), Ubuntu server: (Velociraptor management server), Windows server: (Domain Controller), Windows 11 machines (part of the active directory)
+-  
 - **SIEM / log analysis tools:**
+-  Wazuh: (open source security platform that unifies XDR and SIEM)
+-  
 - **Endpoint, network, or cloud data sources:**
 - **Detection frameworks:** MITRE ATT&CK, Sigma, or others
 - **Architecture:** link an exported diagram from [`evidence/`](evidence/README.md)
